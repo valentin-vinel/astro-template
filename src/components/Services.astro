@@ -1,0 +1,36 @@
+---
+// src/components/Services.astro
+
+const services = [
+  {
+    icon: "🎯",
+    title: "Stratégie digitale",
+    description: "Développez une présence en ligne performante et adaptée à vos objectifs business."
+  },
+  {
+    icon: "💻",
+    title: "Développement web",
+    description: "Sites vitrines, e-commerce et applications sur mesure avec les dernières technologies."
+  },
+  {
+    icon: "📈",
+    title: "SEO & Marketing",
+    description: "Optimisation pour les moteurs de recherche et campagnes marketing ciblées."
+  }
+];
+---
+
+<section id="services" class="services">
+  <div class="container">
+    <h2>Nos Services</h2>
+    <div class="services-grid">
+      {services.map(service => (
+        <article class="service-card">
+          <div class="service-icon">{service.icon}</div>
+          <h3>{service.title}</h3>
+          <p>{service.description}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

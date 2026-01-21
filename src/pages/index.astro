@@ -1,11 +1,65 @@
 ---
-import Welcome from '../components/Welcome.astro';
+// src/pages/index.astro
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Services from '../components/Services.astro';
+import Footer from '../components/Footer.astro';
 ---
 
-<Layout>
-	<Welcome />
+<Layout 
+  title="Mon Entreprise - Services Professionnels"
+  description="Découvrez nos services de qualité pour votre entreprise. Expertise, innovation et accompagnement personnalisé."
+>
+  <Header />
+  
+  <Hero 
+    title="Développez votre activité avec nos solutions"
+    subtitle="Expert en accompagnement digital depuis 2020"
+  />
+  
+  <Services />
+  
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text">
+          <h2>À propos de nous</h2>
+          <p>Depuis plusieurs années, nous accompagnons les entreprises dans leur transformation digitale. Notre équipe d'experts passionnés met son savoir-faire au service de votre réussite.</p>
+          <p>Nous croyons en une approche personnalisée où chaque projet est unique et mérite une attention particulière.</p>
+        </div>
+        <div class="about-image">
+          <div class="placeholder-image">Votre image ici</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contactez-nous</h2>
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="name">Nom</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+      </form>
+    </div>
+  </section>
+  
+  <Footer />
 </Layout>
